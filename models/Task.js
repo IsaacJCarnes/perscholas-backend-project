@@ -9,7 +9,8 @@ const taskSchema = new Schema({
     type: String,
   },
   status: {
-    type: 'To Do' | 'In Progress' | 'Done',
+    type: String,
+    enum: ['To Do', 'In Progress', 'Done'],
     default: 'To Do'
   },
   project: {
